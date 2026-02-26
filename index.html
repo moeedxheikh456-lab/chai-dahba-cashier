@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Chai Counter</title>
+  <style>
+    body {
+      font-family: 'Times New Roman';
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    #counter {
+      font-size: 80px;
+      margin: 20px;
+    }
+
+    button {
+      font-size: 20px;
+      padding: 10px 20px;
+      margin: 10px;
+      cursor: pointer;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>☕ Chai Dhaba Counter</h1>
+
+  <div id="counter">0</div>
+
+  <button onclick="addChai()">Add Chai</button>
+  <button onclick="removeChai()">Remove Chai</button>
+
+  <script>
+    // variable using let (NOT var)
+    let count = 0;
+
+    function addChai() {
+      count = count + 1;
+      document.getElementById("counter").innerText = count;
+    }
+
+    function removeChai() {
+      if (count > 0) {
+        count = count - 1;
+        document.getElementById("counter").innerText = count;
+      }
+    }
+  </script>
+
+</body>
+</html>
